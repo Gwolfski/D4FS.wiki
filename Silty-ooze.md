@@ -1,0 +1,1 @@
+Silty ooze. Not a nice thing. Found at the bottom of oceans. Supports aquifers (obviously). Made by Gwolfski.

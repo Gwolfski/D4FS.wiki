@@ -1,0 +1,3 @@
+A seemingly normal metal found in the motherrock. However, some claim that it has hidden power...
+
+A weaker version of iron. Made by Gwolfski.

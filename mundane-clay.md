@@ -1,0 +1,1 @@
+Nothing special. Your standard, run-of-the-mill clay. Can be fired to produce clayware.

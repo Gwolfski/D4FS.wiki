@@ -1,0 +1,1 @@
+Simple sand. As simple as it gets. Plain old sand. Can be smelted to make glass.
